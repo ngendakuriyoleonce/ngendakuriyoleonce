@@ -2,7 +2,7 @@
 ### Junior Full-Stack Laravel Developer
 
 📍 Umm Al Quwain, United Arab Emirates  
-📧 ngendakuriyoleonce@gmail.com  
+📧 ngendakuriyoleonce75@gmail.com  
 📱 +971 54 564 9732  
 🔗 GitHub: https://github.com/ngendakuriyoleonce  
 🔗 LinkedIn: https://linkedin.com/in/leonce-ngendakuriyo  
