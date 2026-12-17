@@ -183,7 +183,7 @@ Online shopping platform.
 
 # GITHUB PROJECTS
 
-- Smart Office Suite
-- HR Management System
+- [Smart Office Suite](https://github.com/ngendakuriyoleonce/smart-office-suite)
+- [HR Management System](https://github.com/ngendakuriyoleonce/HR_Management)
 - Leonce Blog
 - E-Commerce Management System
